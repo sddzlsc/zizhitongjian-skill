@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+SKILL_FILE="$ROOT_DIR/skills/arming-chronicle/SKILL.md"
+
+if [ -f "$SKILL_FILE" ]; then
+  echo "[zztj-skill] Session armed with arming-chronicle"
+else
+  echo "[zztj-skill] arming-chronicle skill not found" >&2
+  exit 1
+fi

@@ -1,0 +1,8 @@
+{
+  "hooks": {
+    "session-start": {
+      "posix": "hooks/session-start",
+      "powershell": "hooks/session-start.ps1"
+    }
+  }
+}
